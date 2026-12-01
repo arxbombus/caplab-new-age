@@ -1,0 +1,6 @@
+glob_matcher: doublestar
+
+commit-msg:
+  commands:
+    conventional-commit:
+      run: mise exec -- cog verify --file "{1}"
