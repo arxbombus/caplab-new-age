@@ -1,0 +1,1137 @@
+[COMPANY]
+Company = Alderweft
+CEO = Vivienne Lockwood
+Focus = Retail
+Product Expertise = APPAREL, 80
+
+[COMPANY]
+Company = Anukram Systems Pvt. Ltd.
+CEO = Rituja Deshpande
+Focus = Software
+Software Expertise = SC_SCDIS, 80
+
+[COMPANY]
+Company = Arbel Systems
+CEO = Yang Jinhai
+Focus = Retail
+Product Expertise = MEDTECH, 80
+
+[COMPANY]
+Company = Ayasawa Industries
+CEO = Tanaka Masato
+Focus = All
+
+[COMPANY]
+Company = Bertille Vauchet
+CEO = Margot Delacroix
+Focus = Retail
+Product Expertise = BAGACC, 80
+
+[COMPANY]
+Company = Blue Sigma Capital
+CEO = Cian Doherty
+Focus = Bank
+
+[COMPANY]
+Company = Changfu Holdings Co. Ltd.
+CEO = Xie Rouwen
+Focus = All
+
+[COMPANY]
+Company = Cindora Inc.
+CEO = Bennett Ashford
+Focus = All
+
+[COMPANY]
+Company = Cryotek Systems Inc.
+CEO = Lee Jaehyun
+Focus = Retail
+Product Expertise = ELECTRON, 80
+
+[COMPANY]
+Company = Deltawerk Technik AG
+CEO = Debjani Bose
+Focus = Retail
+Product Expertise = INDEQUIP, 80
+
+[COMPANY]
+Company = Dornfeld Motoren Werke AG
+CEO = Marlene Vogt
+Focus = Retail
+Product Expertise = AUTO, 80
+
+[COMPANY]
+Company = Ebele Nwosu
+CEO = Nur Aisyah binti Zulkifli
+Focus = Retail
+Product Expertise = COSMETIC, 80
+
+[COMPANY]
+Company = Fairhaven Pty Ltd
+CEO = Felix Hawthorne
+Focus = Media
+
+[COMPANY]
+Company = Folke Norrdal AB
+CEO = Eleni Alexiou
+Focus = Retail
+Product Expertise = FURN, 80
+
+[COMPANY]
+Company = Fractfolio SAS
+CEO = Kato Misaki
+Focus = Software
+Software Expertise = SC_CREAT, 80
+
+[COMPANY]
+Company = Griya Teras International
+CEO = Tapiwa Chikowore
+Focus = Retail
+Product Expertise = SERVHOSP, 80
+
+[COMPANY]
+Company = Halderick Enterprises
+CEO = Pavel Svoboda
+Focus = Retail
+Product Expertise = SERVHEAL, 80
+
+[COMPANY]
+Company = Inland AB
+CEO = Anika Brandt
+Focus = Insurance
+
+[COMPANY]
+Company = JQSN Holdings
+CEO = Latifa Al Nuaimi
+Focus = Retail
+Product Expertise = SERVENTR, 80
+
+[COMPANY]
+Company = Kogane Works
+CEO = Kanya Suksawat
+Focus = Retail
+Product Expertise = CREATIVE, 80
+
+[COMPANY]
+Company = KTS International
+CEO = Lin Yuchen
+Focus = Retail
+Product Expertise = COMPUTER, 80
+
+[COMPANY]
+Company = Lata Keluskar
+CEO = Navid Rahimi
+Focus = Retail
+Product Expertise = JEWELRY, 80
+
+[COMPANY]
+Company = Ledgervane Ltd.
+CEO = Isla Campbell
+Focus = Retail
+Product Expertise = SERVPROF, 80
+
+[COMPANY]
+Company = Malnad Industries
+CEO = Yash Sethi
+Focus = All
+
+[COMPANY]
+Company = Meghdoot International
+CEO = Rabia Farooq
+Focus = Retail
+Product Expertise = MANFOODS, 80
+
+[COMPANY]
+Company = Monteluna
+CEO = Florencia Aguirre
+Focus = Retail
+Product Expertise = SERVCAFE, 80
+
+[COMPANY]
+Company = Ningyueli
+CEO = Luo Xinyi
+Focus = Internet
+Internet Expertise = Social Network, 80
+
+[COMPANY]
+Company = NMSK Oy
+CEO = Lukasz Wojcik
+Focus = Retail
+Product Expertise = COMMUN, 80
+
+[COMPANY]
+Company = Onseol
+CEO = Jung Taeyang
+Focus = Retail
+Product Expertise = HOMEAPP, 80
+
+[COMPANY]
+Company = Orsena S.p.A.
+CEO = Leandro Ferretti
+Focus = Retail
+Product Expertise = CIVILMAR, 80
+
+[COMPANY]
+Company = Palenque S.A. de C.V.
+CEO = Montserrat Ochoa
+Focus = Retail
+Product Expertise = PACKDRNK, 80
+
+[COMPANY]
+Company = Parcelstone Corporation
+CEO = Cho Sungjin
+Focus = Real Estate
+
+[COMPANY]
+Company = Qingsen Capital
+CEO = Rashid Al Mansouri
+Focus = Stock
+
+[COMPANY]
+Company = Quintwoven Systems
+CEO = Wang Zeyu
+Focus = Software
+Software Expertise = SC_ENTRP, 80
+
+[COMPANY]
+Company = River Embankment
+CEO = Dulce Santillan
+Focus = Real Estate
+
+[COMPANY]
+Company = Roseraie
+CEO = Gao Yuxin
+Focus = Retail
+Product Expertise = PERSCARE, 80
+
+[COMPANY]
+Company = Rovelle
+CEO = Kweku Boateng
+Focus = Retail
+Product Expertise = WATCH, 80
+
+[COMPANY]
+Company = Sankofa
+CEO = Lerato Molefe
+Focus = Media
+
+[COMPANY]
+Company = Sofra
+CEO = Chipo Ncube
+Focus = Retail
+Product Expertise = SERVREST, 80
+
+[COMPANY]
+Company = Straits Hearth Products
+CEO = Pailin Charoen
+Focus = Retail
+Product Expertise = HOUSE, 80
+
+[COMPANY]
+Company = Takanose Works
+CEO = Matsumoto Ayumi
+Focus = Retail
+Product Expertise = ROBOTICS, 80
+
+[COMPANY]
+Company = TMRL Corporation
+CEO = Zhao Qiming
+Focus = Tech
+
+[COMPANY]
+Company = Trussborne Industries
+CEO = Cheikh Fall
+Focus = Retail
+Product Expertise = DEFENSE, 80
+
+[COMPANY]
+Company = Under Every Sky plc
+CEO = Aitor Etxeberria
+Focus = Insurance
+
+[COMPANY]
+Company = Velsago Ltd.
+CEO = Alistair Pembroke
+Focus = Retail
+Product Expertise = CIVILAVI, 80
+
+[COMPANY]
+Company = Voltra NV
+CEO = Dario Sandoval
+Focus = Tech
+
+[COMPANY]
+Company = Weighworth Investments
+CEO = Vincent Rosenthal
+Focus = Stock
+
+[COMPANY]
+Company = Wind Geometry Systems
+CEO = Yetunde Ogunleye
+Focus = Retail
+Product Expertise = ENERGY, 80
+
+[COMPANY]
+Company = X-Lattice GmbH
+CEO = Milos Jovanovic
+Focus = Tech
+
+[COMPANY]
+Company = Yongrui
+CEO = Chen Yufeng
+Focus = Retail
+Product Expertise = PHARMA, 80
+
+[COMPANY]
+Company = Zurravia
+CEO = Patricia Rosales
+Focus = Internet
+Internet Expertise = Online Marketplace, 80
+
+[COMPANY]
+Company = Abonse Estates Ltd.
+CEO = Abena Twumasi
+Focus = Retail
+Product Expertise = SERVHOSP, 80
+
+[COMPANY]
+Company = Agathe Courvel
+CEO = Joaquin Sepulveda
+Focus = Retail
+Product Expertise = JEWELRY, 80
+
+[COMPANY]
+Company = Agradoot Industries Ltd.
+CEO = Rafiq Mahmud
+Focus = All
+
+[COMPANY]
+Company = Ailemont International
+CEO = Alessandra Marchetti
+Focus = Retail
+Product Expertise = CIVILAVI, 80
+
+[COMPANY]
+Company = Aksenkin Works
+CEO = Andrei Popescu
+Focus = Retail
+Product Expertise = DEFENSE, 80
+
+[COMPANY]
+Company = Amapola S.A. de C.V.
+CEO = Ximena Villasenor
+Focus = Retail
+Product Expertise = MANFOODS, 80
+
+[COMPANY]
+Company = Aramirim S.A.
+CEO = Alondra Ponce
+Focus = All
+
+[COMPANY]
+Company = Autumn Highland Inc.
+CEO = Niccolo Venturi
+Focus = Retail
+Product Expertise = RECDRUG, 80
+
+[COMPANY]
+Company = Axialume Technologies
+CEO = Park Donghyun
+Focus = Retail
+Product Expertise = MEDTECH, 80
+
+[COMPANY]
+Company = Barum Works Co. Ltd.
+CEO = Baek Seowon
+Focus = Retail
+Product Expertise = FOOTWEAR, 80
+
+[COMPANY]
+Company = Bellwether Mutual Ltd.
+CEO = Laurence Selwick
+Focus = Insurance
+
+[COMPANY]
+Company = Ben Sap Property JSC
+CEO = Dang Thuy Dung
+Focus = Real Estate
+
+[COMPANY]
+Company = Brisa Nova S.A.
+CEO = Bassel Hamdan
+Focus = Retail
+Product Expertise = RECDRUG, 80
+
+[COMPANY]
+Company = Cape Horizon Pty Ltd.
+CEO = Bongani Mthembu
+Focus = All
+
+[COMPANY]
+Company = Chenghui Financial Holdings
+CEO = Liu Chengzhi
+Focus = Bank
+
+[COMPANY]
+Company = Corevista Inc.
+CEO = Ondrej Dvorak
+Focus = Software
+Software Expertise = SC_ENGIN, 80
+
+[COMPANY]
+Company = Crumble & Co.
+CEO = Sok Vireak
+Focus = Retail
+Product Expertise = SNACKS, 80
+
+[COMPANY]
+Company = Dongchan Holdings Co. Ltd.
+CEO = Huo Chengyi
+Focus = All
+
+[COMPANY]
+Company = Eastmere plc
+CEO = Saoirse Keane
+Focus = Bank
+
+[COMPANY]
+Company = Elise Vautravers
+CEO = Takahashi Shun
+Focus = Retail
+Product Expertise = WATCH, 80
+
+[COMPANY]
+Company = Fermingle BV
+CEO = Tristan Holloway
+Focus = Retail
+Product Expertise = MANFOODS, 80
+
+[COMPANY]
+Company = Fontechiara Banca S.p.A.
+CEO = Chiara Conti
+Focus = Bank
+
+[COMPANY]
+Company = FVQ Systems Corporation
+CEO = Gabriel Whitfield
+Focus = Retail
+Product Expertise = COMPUTER, 80
+
+[COMPANY]
+Company = Gatebriar Ltd.
+CEO = Ewan Fraser
+Focus = Retail
+Product Expertise = SERVDEFS, 80
+
+[COMPANY]
+Company = Geumha International
+CEO = Yoon Hyunseok
+Focus = Tech
+
+[COMPANY]
+Company = Glycenda
+CEO = Theresa Krauss
+Focus = Retail
+Product Expertise = PHARMA, 80
+
+[COMPANY]
+Company = Grainmetric Works
+CEO = Guo Shuyun
+Focus = Retail
+Product Expertise = MANFOODS, 80
+
+[COMPANY]
+Company = Granary Bend Holdings
+CEO = Peter Mwangi
+Focus = Bank
+
+[COMPANY]
+Company = Grupo Aranda Salud
+CEO = Xu Zhiyuan
+Focus = Retail
+Product Expertise = PHARMA, 80
+
+[COMPANY]
+Company = Gyeol Systems Co. Ltd.
+CEO = Jang Minjae
+Focus = Software
+Software Expertise = SC_HUMIF, 80
+
+[COMPANY]
+Company = Haotai International
+CEO = Alonso Carrasco
+Focus = Retail
+Product Expertise = ENERGY, 80
+
+[COMPANY]
+Company = Hapunan Hearth Corp.
+CEO = Lourdes Dimapilis
+Focus = Retail
+Product Expertise = SERVCAFE, 80
+
+[COMPANY]
+Company = Haql Industries
+CEO = Walid Saad
+Focus = Retail
+Product Expertise = FUELS, 80
+
+[COMPANY]
+Company = Hardcourt Foundry Holdings Inc.
+CEO = Nina Kwon
+Focus = All
+
+[COMPANY]
+Company = Harmonic Span
+CEO = Zhang Wenhao
+Focus = Retail
+Product Expertise = COMMUN, 80
+
+[COMPANY]
+Company = Hengda Property Group
+CEO = Cai Wenjing
+Focus = Real Estate
+
+[COMPANY]
+Company = Hengyue Holdings
+CEO = Reem Khalil
+Focus = Insurance
+
+[COMPANY]
+Company = Hexaspindle Systems GmbH
+CEO = Shafiq Hossain
+Focus = Retail
+Product Expertise = INDEQUIP, 80
+
+[COMPANY]
+Company = Hingefox Systems
+CEO = Femi Afolayan
+Focus = Retail
+Product Expertise = ROBOTICS, 80
+
+[COMPANY]
+Company = Index Lantern
+CEO = Marieme Seck
+Focus = Internet
+Internet Expertise = Search Engine, 80
+
+[COMPANY]
+Company = Jiangbei United
+CEO = Ahn Seulgi
+Focus = Retail
+Product Expertise = SERVUTIL, 80
+
+[COMPANY]
+Company = Jiangcheng Enterprises
+CEO = Hwang Soyeon
+Focus = Retail
+Product Expertise = SERVPASS, 80
+
+[COMPANY]
+Company = Jin Hu Food Group
+CEO = Sun Ruoxi
+Focus = Retail
+Product Expertise = SERVCAFE, 80
+
+[COMPANY]
+Company = Jinlu Systems
+CEO = Fawad Ashraf
+Focus = Retail
+Product Expertise = COMPUTER, 80
+
+[COMPANY]
+Company = Kakitsugi Data KK
+CEO = Shibasaki Toma
+Focus = Internet
+Internet Expertise = Business Data Service, 80
+
+[COMPANY]
+Company = Kardenfels AG
+CEO = Konrad Stein
+Focus = All
+
+[COMPANY]
+Company = Karpatia a.s.
+CEO = Petra Kralova
+Focus = Retail
+Product Expertise = RAILSYS, 80
+
+[COMPANY]
+Company = Karvai Group
+CEO = Ishara Senanayake
+Focus = All
+
+[COMPANY]
+Company = Kashihama Holdings
+CEO = Yamamoto Tetsuya
+Focus = Retail
+Product Expertise = SERVPASS, 80
+
+[COMPANY]
+Company = Kelani Enterprises
+CEO = Mehwish Anwar
+Focus = Retail
+Product Expertise = SERVREST, 80
+
+[COMPANY]
+Company = Kendre Mercantile Group
+CEO = Pooja Bhansali
+Focus = Bank
+
+[COMPANY]
+Company = Kieselspur Beteiligungen GmbH
+CEO = Tobias Hartmann
+Focus = Stock
+
+[COMPANY]
+Company = Kinetta Inc.
+CEO = Rohan Raval
+Focus = Internet
+Internet Expertise = Video Platform, 80
+
+[COMPANY]
+Company = Kitovu Health Ltd.
+CEO = Baraka Mwawasi
+Focus = Retail
+Product Expertise = SERVHEAL, 80
+
+[COMPANY]
+Company = KQVL Corporation
+CEO = Nikola Stojanovic
+Focus = All
+
+[COMPANY]
+Company = Lago Sur S.A.
+CEO = Kittisak Boonma
+Focus = Retail
+Product Expertise = PACKDRNK, 80
+
+[COMPANY]
+Company = Lantern Afloat
+CEO = Cem Arslan
+Focus = Retail
+Product Expertise = SERVHOSP, 80
+
+[COMPANY]
+Company = Latchcomet Ltd.
+CEO = Nomsa Ndlovu
+Focus = Software
+Software Expertise = SC_SECUR, 80
+
+[COMPANY]
+Company = Lianjing Industries Co. Ltd.
+CEO = Qiu Shiting
+Focus = Retail
+Product Expertise = ELECTRON, 80
+
+[COMPANY]
+Company = Lidia Vescori
+CEO = Lukas Eberhardt
+Focus = Retail
+Product Expertise = FOOTWEAR, 80
+
+[COMPANY]
+Company = Lise Vaubert
+CEO = Beatrice Romano
+Focus = Retail
+Product Expertise = COSMETIC, 80
+
+[COMPANY]
+Company = Loogika Systems
+CEO = Tanya Khanna
+Focus = Software
+Software Expertise = SC_AI, 80
+
+[COMPANY]
+Company = Lumicarve Co. Ltd.
+CEO = Choi Seungho
+Focus = Retail
+Product Expertise = ELECTRON, 80
+
+[COMPANY]
+Company = Lumina Inc.
+CEO = Maren Ellwood
+Focus = Internet
+Internet Expertise = Experience Marketplace, 80
+
+[COMPANY]
+Company = Lurin Products
+CEO = Ito Yusuke
+Focus = Retail
+Product Expertise = PERSCARE, 80
+
+[COMPANY]
+Company = Lutharc
+CEO = Yamada Rina
+Focus = Retail
+Product Expertise = CREATIVE, 80
+
+[COMPANY]
+Company = LVQT JSC
+CEO = Ahmad Firdaus bin Ismail
+Focus = Retail
+Product Expertise = FOOTWEAR, 80
+
+[COMPANY]
+Company = Main Clause Ltd.
+CEO = Cristian Ionescu
+Focus = Software
+Software Expertise = SC_SYSTM, 80
+
+[COMPANY]
+Company = Marsa Holdings
+CEO = Marwan Saleh
+Focus = Real Estate
+
+[COMPANY]
+Company = Merehatch Bank plc
+CEO = Naveen Bhavnani
+Focus = Bank
+
+[COMPANY]
+Company = Meridiano Consulting Group
+CEO = Colette Rousseau
+Focus = Retail
+Product Expertise = SERVPROF, 80
+
+[COMPANY]
+Company = Mesa Mansa S.A. de C.V.
+CEO = Ramon Escobedo Valle
+Focus = Retail
+Product Expertise = SERVREST, 80
+
+[COMPANY]
+Company = Mettler Balancier AG
+CEO = Verena Mettler
+Focus = Retail
+Product Expertise = WATCH, 80
+
+[COMPANY]
+Company = Milkbanner Ltd.
+CEO = Ivana Vukovic
+Focus = Retail
+Product Expertise = LPRODUCT, 80
+
+[COMPANY]
+Company = Miyahori Capital
+CEO = Yoshida Akane
+Focus = Stock
+
+[COMPANY]
+Company = Mizanah Systems LLC
+CEO = Omar Al Mazrouei
+Focus = Software
+Software Expertise = SC_BUSFN, 80
+
+[COMPANY]
+Company = Moravian Works
+CEO = Esteban Cardenas Ruiz
+Focus = Retail
+Product Expertise = RAILSYS, 80
+
+[COMPANY]
+Company = Nagihane KK
+CEO = Sakurai Aoi
+Focus = Internet
+Internet Expertise = Messaging Service, 80
+
+[COMPANY]
+Company = Nanjing Anhe Co. Ltd.
+CEO = Li Haoran
+Focus = Retail
+Product Expertise = HOMEAPP, 80
+
+[COMPANY]
+Company = Narukoshi Co. Ltd.
+CEO = Anais Chevalier
+Focus = Retail
+Product Expertise = AUTO, 80
+
+[COMPANY]
+Company = Navira Ltd.
+CEO = Shantanu Ghosh
+Focus = Retail
+Product Expertise = PHARMA, 80
+
+[COMPANY]
+Company = Nibras Systems
+CEO = Mahsa Ebrahimi
+Focus = Software
+Software Expertise = SC_ENTRP, 80
+
+[COMPANY]
+Company = Nimnaya Research Ltd.
+CEO = Tharushi Gunasekara
+Focus = Tech
+
+[COMPANY]
+Company = Ninth Current
+CEO = Fernando Solis
+Focus = Media
+
+[COMPANY]
+Company = Nivara House Pvt. Ltd.
+CEO = Zoya Contractor
+Focus = Retail
+Product Expertise = SERVWELL, 80
+
+[COMPANY]
+Company = Noemie Brissac SAS
+CEO = Noemie Brissac
+Focus = Retail
+Product Expertise = JEWELRY, 80
+
+[COMPANY]
+Company = Odd Hours Ltd.
+CEO = Ece Ozturk
+Focus = Media
+
+[COMPANY]
+Company = Okwu House Media Ltd.
+CEO = Obinna Eze
+Focus = Media
+
+[COMPANY]
+Company = Orbit Parade
+CEO = Pham Anh Tuan
+Focus = Retail
+Product Expertise = TOY, 80
+
+[COMPANY]
+Company = Pano de Cena S.A.
+CEO = Camila Tavares Nobre
+Focus = Retail
+Product Expertise = SERVENTR, 80
+
+[COMPANY]
+Company = Phasegrain
+CEO = He Wanqing
+Focus = Tech
+
+[COMPANY]
+Company = Pipquake
+CEO = Han Yejin
+Focus = Retail
+Product Expertise = SNACKS, 80
+
+[COMPANY]
+Company = Polder Matrix BV
+CEO = Linnea Holm
+Focus = Retail
+Product Expertise = SERVPROF, 80
+
+[COMPANY]
+Company = Proofweft Pte. Ltd.
+CEO = Yazhini Nadarajan
+Focus = Internet
+Internet Expertise = Digital Identity Service, 80
+
+[COMPANY]
+Company = PT Lintas Sembada Investama
+CEO = Bagas Wiratama
+Focus = All
+
+[COMPANY]
+Company = PT Panggung Nalar
+CEO = Citra Prameswari
+Focus = Software
+Software Expertise = SC_ENTTM, 80
+
+[COMPANY]
+Company = Punchspring
+CEO = Emile Delaunay
+Focus = Retail
+Product Expertise = SPORT_EQ, 80
+
+[COMPANY]
+Company = Puyu Computing Co. Ltd.
+CEO = Shen Yuning
+Focus = Software
+Software Expertise = SC_OS_PC, 80
+
+[COMPANY]
+Company = QFTR Services
+CEO = Brian Onyango
+Focus = Retail
+Product Expertise = SERVTECH, 80
+
+[COMPANY]
+Company = QHVR Industries
+CEO = Shalini Venkataraman
+Focus = Tech
+
+[COMPANY]
+Company = Qiaoling
+CEO = Hoang Minh Chau
+Focus = Retail
+Product Expertise = TOY, 80
+
+[COMPANY]
+Company = Quillspar Investments Ltd.
+CEO = Rocio Beltran Medina
+Focus = Stock
+
+[COMPANY]
+Company = Ravelcourt Capital
+CEO = Kobayashi Yuji
+Focus = Retail
+Product Expertise = SERVPROF, 80
+
+[COMPANY]
+Company = Redoubt International
+CEO = Rana Masri
+Focus = Retail
+Product Expertise = SERVDEFS, 80
+
+[COMPANY]
+Company = Reelflint Inc.
+CEO = Chiamaka Umeh
+Focus = Media
+
+[COMPANY]
+Company = Relaycrest Corporation
+CEO = Sanjana Ahuja
+Focus = Retail
+Product Expertise = SERVUTIL, 80
+
+[COMPANY]
+Company = Remainder Works Inc.
+CEO = Owen Bellamy
+Focus = Software
+Software Expertise = SC_ADVCO, 80
+
+[COMPANY]
+Company = Rivet Inc.
+CEO = Jelena Nikolic
+Focus = Internet
+Internet Expertise = Automated Procurement, 80
+
+[COMPANY]
+Company = RKMZ Ltd.
+CEO = Hina Javed
+Focus = Retail
+Product Expertise = APPAREL, 80
+
+[COMPANY]
+Company = Ronghe Holdings
+CEO = Zhou Mingyuan
+Focus = All
+
+[COMPANY]
+Company = Rose Adwick
+CEO = Ane Larranaga
+Focus = Retail
+Product Expertise = BAGACC, 80
+
+[COMPANY]
+Company = Sarym Group
+CEO = Raghav Menon
+Focus = Retail
+Product Expertise = FUELS, 80
+
+[COMPANY]
+Company = Schienenbogen Holding GmbH
+CEO = Gregor Lenzner
+Focus = All
+
+[COMPANY]
+Company = Sediba Commons Pty Ltd.
+CEO = Kavisha Dhanji
+Focus = Real Estate
+
+[COMPANY]
+Company = Sembada Group
+CEO = Miguel Villanueva
+Focus = Retail
+Product Expertise = FURN, 80
+
+[COMPANY]
+Company = Seoryun Industries
+CEO = Hong Chaewon
+Focus = All
+
+[COMPANY]
+Company = Serra Norte Holdings
+CEO = Milagros Saavedra
+Focus = All
+
+[COMPANY]
+Company = Signal Cairn
+CEO = Maialen Zubizarreta
+Focus = Tech
+
+[COMPANY]
+Company = Sila Khem Holdings Co. Ltd.
+CEO = Pimlada Thanasiri
+Focus = All
+
+[COMPANY]
+Company = Silex Werke GmbH
+CEO = Ishaan Bhatia
+Focus = Retail
+Product Expertise = ENERGY, 80
+
+[COMPANY]
+Company = Sitt el Bahr SAL
+CEO = Salma Habib
+Focus = Media
+
+[COMPANY]
+Company = Slatefinch Group
+CEO = Leonor Matos
+Focus = Insurance
+
+[COMPANY]
+Company = Sofalith
+CEO = Iker Aramburu
+Focus = Retail
+Product Expertise = FURN, 80
+
+[COMPANY]
+Company = Song Nep JSC
+CEO = Pham Gia Kiet
+Focus = Internet
+Internet Expertise = CDN Service, 80
+
+[COMPANY]
+Company = Sonomiya KK
+CEO = Mizuno Keisuke
+Focus = Retail
+Product Expertise = CREATIVE, 80
+
+[COMPANY]
+Company = Splitstride
+CEO = Carmen Cisneros
+Focus = Retail
+Product Expertise = SPORT_EQ, 80
+
+[COMPANY]
+Company = Stair & Gable Ltd.
+CEO = Luz Mercado
+Focus = Real Estate
+
+[COMPANY]
+Company = Stormcabinet
+CEO = Abhinav Chatterjee
+Focus = Internet
+Internet Expertise = Cloud Services, 80
+
+[COMPANY]
+Company = Sundskjaer AS
+CEO = Torleif Rydning
+Focus = Retail
+Product Expertise = CIVILMAR, 80
+
+[COMPANY]
+Company = Tallo Circuit Pvt. Ltd.
+CEO = Sabina Thapa
+Focus = Tech
+
+[COMPANY]
+Company = Tallymoth Pte. Ltd.
+CEO = Lim Joonho
+Focus = Internet
+Internet Expertise = Payment Network, 80
+
+[COMPANY]
+Company = Teduh Holdings Sdn. Bhd.
+CEO = Azlan bin Razak
+Focus = All
+
+[COMPANY]
+Company = Tern Cove Mutual Inc.
+CEO = Heather Caird
+Focus = Insurance
+
+[COMPANY]
+Company = The Gentle Detour
+CEO = Orla Brennan
+Focus = Retail
+Product Expertise = SERVWELL, 80
+
+[COMPANY]
+Company = Thimblearc Pte. Ltd.
+CEO = Song Jieun
+Focus = Retail
+Product Expertise = MEDTECH, 80
+
+[COMPANY]
+Company = Tidy Porcupine
+CEO = Usman Tariq
+Focus = Retail
+Product Expertise = HOUSE, 80
+
+[COMPANY]
+Company = Triagespan Ltd.
+CEO = Elise Kovac
+Focus = Retail
+Product Expertise = SERVHEAL, 80
+
+[COMPANY]
+Company = Tsurubane Holdings KK
+CEO = Suzuki Daisuke
+Focus = All
+
+[COMPANY]
+Company = Ujan Capital Pvt. Ltd.
+CEO = Sanjay Banerjee
+Focus = Stock
+
+[COMPANY]
+Company = Vayal Systems Pvt. Ltd.
+CEO = Karthik Ilango
+Focus = Software
+Software Expertise = SC_HEALT, 80
+
+[COMPANY]
+Company = Velvet Inlet
+CEO = Duarte Figueiredo
+Focus = Retail
+Product Expertise = SERVWELL, 80
+
+[COMPANY]
+Company = Veyrick Inc.
+CEO = Ronan Gallagher
+Focus = Retail
+Product Expertise = LPRODUCT, 80
+
+[COMPANY]
+Company = Vikstuen
+CEO = Magnus Dahl
+Focus = Retail
+Product Expertise = CIVILMAR, 80
+
+[COMPANY]
+Company = Violet Relay
+CEO = Paloma Serrano
+Focus = Internet
+Internet Expertise = Streaming Service, 80
+
+[COMPANY]
+Company = VivaCena
+CEO = Ignacio Benitez
+Focus = Retail
+Product Expertise = SERVENTR, 80
+
+[COMPANY]
+Company = Wasl Aeronautics CJSC
+CEO = Nouf Al Harbi
+Focus = Retail
+Product Expertise = CIVILAVI, 80
+
+[COMPANY]
+Company = Xiaocun Works Co. Ltd.
+CEO = Fang Meilin
+Focus = Retail
+Product Expertise = TOY, 80
+
+[COMPANY]
+Company = Zheliu Networks Co. Ltd.
+CEO = Luo Yanzhou
+Focus = Internet
+Internet Expertise = API Service, 80
+
+[COMPANY]
+Company = Zhukarev Enterprises
+CEO = Patricio Montero
+Focus = Retail
+Product Expertise = SERVTECH, 80

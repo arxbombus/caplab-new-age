@@ -1,0 +1,14 @@
+// Full replacement for the New Age v0.5.20 playtest.
+// All listed consumer computing hardware uses the existing OS_PC type.
+
+[SOFTWARE]
+OS_PC
+
+[OS_PC]
+DESKCOMP, NIL
+EDGEAICO, DESKCOMP
+MOLCOMP, DESKCOMP
+MORPCOMP, DESKCOMP
+NEURALCP, DESKCOMP
+NOTECOMP, DESKCOMP
+TABLCOMP, DESKCOMP

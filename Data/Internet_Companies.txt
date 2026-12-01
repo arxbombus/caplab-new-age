@@ -1,0 +1,1017 @@
+[Define]
+Type=Adaptive Entertainment Network
+Revenue model=Advertising
+Userbase potential=100
+Average click-through rate=4.5%
+[Overall Quality]
+Tech=60
+Content=40
+[Tech]
+AIMODELS=35
+NARRGEN=35
+AUDIADAPT=30
+[Domains]
+StoryCurrent
+Plotline
+NeverTheSame
+LivingStory
+NextScene
+StoryYou
+EndlessAct
+AudienceOne
+TurnThePage
+OpenEnding
+
+[Define]
+Type=AI Agent Marketplace
+Revenue model=Service Fees
+Userbase potential=100
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+AGENTORCH=30
+MARKETENG=45
+AGENTTRST=25
+[Domains]
+Delegator
+TaskFleet
+Runbook
+Troupe
+StandIn
+Benchmate
+BotLeague
+AgentDock
+MissionQueue
+Turnkey
+
+[Define]
+Type=AI Assistant Service
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=70
+Content=30
+[Tech]
+AGENTORCH=30
+AIMODELS=45
+PERSONAL=25
+[Domains]
+Auden
+Calder
+Linnea
+Ansel
+Tamsin
+Leda
+Etta
+Bram
+Sela
+Rhea
+
+[Define]
+Type=AI Social Network
+Revenue model=Advertising
+Userbase potential=100
+Average click-through rate=5%
+[Overall Quality]
+Tech=50
+Features=50
+[Tech]
+SOCGRAPH=30
+AGENTORCH=30
+SYNTHPERS=40
+[Domains]
+WhosReal
+AnybodyHome
+AlmostPeople
+WeAreNotAlone
+SocialCircuit
+RealEnough
+LivingFeed
+MeAndThem
+FaceValue
+NewFeed
+
+[Define]
+Type=API Service
+Revenue model=Service Fees
+Userbase potential=80
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+APICORE=65
+INTEGRATE=35
+[Domains]
+Pipework
+Callcraft
+Flowhook
+Callback
+Handshake
+Bindr
+Triggerpoint
+SwitchAPI
+Connectd
+OpenMethod
+
+[Define]
+Type=Augmented Reality Network
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=70
+Content=30
+[Tech]
+PERSISTWLD=30
+LOCSERV=30
+SPATIAL=40
+[Domains]
+LayerUp
+Sightcast
+PlaceSignal
+HeadsUp
+AmbientMap
+GroundSignal
+LiveOverlay
+LookCloser
+AnchorView
+ObjectTag
+
+[Define]
+Type=Automated Procurement
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+AGENTORCH=40
+SUPPLIER=60
+[Domains]
+Counteroffer
+Restockd
+Termkeeper
+SupplySync
+SupplyTact
+OrderSense
+VendorRally
+Reorder
+ContractGo
+FairBuy
+
+[Define]
+Type=Brain-to-Brain Network
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=80
+Content=20
+[Tech]
+NEURALNET=40
+EXPENCODE=35
+NEURALPRIV=25
+[Domains]
+Neurocast
+AxonRoute
+PulsePair
+ThoughtPort
+NeuralPost
+SynapseHop
+QuietChannel
+Greywire
+CortexCall
+SignalBridge
+
+[Define]
+Type=Business Data Service
+Revenue model=Subscription
+Userbase potential=80
+[Overall Quality]
+Tech=60
+Content=40
+[Tech]
+DATAAGGR=45
+BUSANLIN=55
+[Domains]
+FirmAtlas
+CompanyLens
+MarketScope
+SectorScan
+DealSignal
+IndustryMap
+CommerceGraph
+CapitalView
+Firmwise
+MarketVector
+
+[Define]
+Type=CDN Service
+Revenue model=Service Fees
+Userbase potential=80
+[Overall Quality]
+Tech=90
+Features=10
+[Tech]
+CONTENTDLV=60
+CLOUDCORE=40
+[Domains]
+Swiftlet
+FlashRoute
+GlobalHop
+Flywheel
+ByteFly
+Edgekick
+BurstNet
+Wavefront
+CloudSkip
+ContentJet
+
+[Define]
+Type=Cloud Services
+Revenue model=Subscription
+Userbase potential=80
+[Overall Quality]
+Tech=90
+Content=10
+[Tech]
+CLOUDCORE=65
+APICORE=35
+[Domains]
+ZeroRack
+Corebuilt
+Arcbolt
+Mainframe
+Stonecloud
+Blueiron
+DataSpan
+ComputeBase
+Skylayer
+Bitworks
+
+[Define]
+Type=Collective Intelligence
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=70
+Content=30
+[Tech]
+AIMODELS=30
+GROUPCOG=40
+CONSSYNTH=30
+[Domains]
+EveryAngle
+The Committee
+QuorumCall
+ThinkAgain
+JointProof
+AnswerEngine
+WiseCrowd
+CollectiveProof
+ManyAngles
+SharedJudgment
+
+[Define]
+Type=Cybersecurity Service
+Revenue model=Subscription
+Userbase potential=90
+[Overall Quality]
+Tech=90
+Content=10
+[Tech]
+SECURSYS=45
+THREATDET=55
+[Domains]
+ThreatMap
+HardStop
+Firebreak
+FirewallX
+Bluecloak
+Nightshift
+Guardrail
+QuietAlarm
+Watchlight
+AlarmGrid
+
+[Define]
+Type=Dating Network
+Revenue model=Subscription
+Userbase potential=75
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+MATCHENG=40
+COMPMODEL=60
+[Domains]
+Mutual
+Twofold
+FirstSpark
+GoodCompany
+MeetCute
+Pairwise
+SamePage
+HelloAgain
+Kindred
+NextDate
+
+[Define]
+Type=Digital Identity Service
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=90
+Features=10
+[Tech]
+TRUSTSYS=45
+SECURSYS=55
+[Domains]
+Whoami
+MirrorID
+Unmistakable
+TellMeWho
+Namesake
+Certifyd
+MeKey
+Nameprint
+KnownBy
+PresentMe
+
+[Define]
+Type=Digital Mind Hosting
+Revenue model=Subscription
+Userbase potential=90
+[Overall Quality]
+Tech=90
+Content=10
+[Tech]
+CLOUDCORE=40
+MINDEXEC=60
+[Domains]
+Everstate
+BeyondBackup
+WakeOn
+SaveState
+LastKnownGood
+WarmBoot
+Afterimage
+StateKeeper
+AlwaysRunning
+MindOn
+
+[Define]
+Type=Distributed Computing
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=90
+Features=10
+[Tech]
+CLOUDCORE=55
+DISTSCHED=45
+[Domains]
+SpareCycles
+IdleShare
+Flockwork
+WeCompute
+Clusterfolk
+Manycore
+OpenCycles
+PoolBit
+Spareware
+BitCoop
+
+[Define]
+Type=E-Commerce
+Revenue model=E-Commerce
+Userbase potential=100
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+DISCOVERY=25
+TRANSRAIL=35
+STOREOPS=40
+[Domains]
+Mallo
+Unboxd
+Cartpop
+Bagful
+Pickd
+Shoplet
+Buyday
+Everybox
+Goodstock
+GetNow
+
+[Define]
+Type=Embodiment Network
+Revenue model=Service Fees
+Userbase potential=100
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+NEURALNET=35
+BODYCTRL=40
+BODYCONT=25
+[Domains]
+Elsebody
+BodyBridge
+NewLimbs
+StepInto
+RemoteSelf
+AnotherMe
+OutThere
+BodyPort
+SecondSkin
+AnywhereYou
+
+[Define]
+Type=Experience Marketplace
+Revenue model=Service Fees
+Userbase potential=100
+[Overall Quality]
+Tech=50
+Features=50
+[Tech]
+EXPLIC=25
+EXPENCODE=45
+MARKETENG=30
+[Domains]
+BorrowedLife
+FirstPerson
+The Memory Shop
+FeelAgain
+OnceMore
+OutOfBody
+LivedIt
+LifeLibrary
+I Was There
+LifeReplay
+
+[Define]
+Type=Food Delivery Platform
+Revenue model=Service Fees
+Userbase potential=70
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+MATCHENG=55
+LOCSERV=45
+[Domains]
+NoDishes
+GrubGo
+OrderBite
+LunchLift
+FoodMood
+ForkRun
+NoshNow
+Plateful
+SupperSprint
+DishRush
+
+[Define]
+Type=Freelance Marketplace
+Revenue model=Service Fees
+Userbase potential=60
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+MARKETENG=55
+CONTRWORK=45
+[Domains]
+Gigsmith
+MadeBy
+Commissiond
+WorkBid
+MakerMeet
+PitchDesk
+SoloWorks
+SkillHire
+GigLink
+TaskUp
+
+[Define]
+Type=Job Portal
+Revenue model=Subscription
+Userbase potential=60
+[Overall Quality]
+Tech=60
+Content=40
+[Tech]
+RANKING=35
+JOBMATCH=65
+[Domains]
+RoleCall
+WorkMatch
+OfferSoon
+HireTap
+NextRole
+Worklist
+FirstRound
+Applyd
+CareerSpring
+OpenRole
+
+[Define]
+Type=Machine Marketplace
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+MATCHENG=45
+MACHINEIO=55
+[Domains]
+Gearshift
+BoltMarket
+CircuitYard
+Motorlane
+Powerbroker
+EngineSwap
+HeavyDuty
+Shiftbox
+MechRoster
+KilowattYard
+
+[Define]
+Type=Messaging Service
+Revenue model=Advertising
+Userbase potential=100
+Average click-through rate=0.8%
+[Overall Quality]
+Tech=70
+Features=30
+[Tech]
+MESSAGENET=60
+SECUREMSG=40
+[Domains]
+Relayline
+Threadwell
+Talkbridge
+Pingpath
+Wordloop
+Chatpath
+Hushly
+TapTalk
+Quicknote
+MessageNest
+
+[Define]
+Type=News Website
+Revenue model=Advertising
+Userbase potential=60
+Average click-through rate=1%
+[Overall Quality]
+Tech=40
+Features=60
+[Tech]
+DATAAGGR=30
+DIGPUB=70
+[Domains]
+Daymark
+Briefline
+OpenDispatch
+CivicPost
+Morning Record
+WorldLedger
+CurrentPress
+The Public Brief
+Daily Meridian
+The Evening Report
+
+[Define]
+Type=Online Advertising Network
+Revenue model=Advertising
+Userbase potential=80
+Average click-through rate=2.5%
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+DATAAGGR=25
+ADBID=45
+ADATTRIB=30
+[Domains]
+ClickSpring
+Reachr
+ViewPulse
+AudienceArc
+AdRelay
+AdChord
+ReachGrid
+AdLift
+AdFolio
+Spotbuy
+
+[Define]
+Type=Online Marketplace
+Revenue model=Service Fees
+Userbase potential=80
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+MARKETENG=60
+TRUSTSYS=40
+[Domains]
+Hagglo
+Bazzr
+Vendd
+SecondLook
+Bidbox
+AllListed
+TagSale
+NewOwner
+OpenLot
+MakeOffer
+
+[Define]
+Type=Online Stock Trading
+Revenue model=Service Fees
+Userbase potential=70
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+DATAAGGR=30
+TRADEEXEC=70
+[Domains]
+TickerTap
+TradeDeck
+StockPilot
+GreenCandle
+MarketMint
+OpenBell
+FolioGo
+Longshort
+Tickerbox
+MarketReady
+
+[Define]
+Type=Payment Network
+Revenue model=Service Fees
+Userbase potential=80
+[Overall Quality]
+Tech=90
+Features=10
+[Tech]
+TRANSRAIL=60
+FRAUD=40
+[Domains]
+Payrail
+Clearpass
+VoltPay
+Sendwell
+Cashmesh
+Flowcard
+SettleNet
+Paxwire
+ValueWire
+ValueTap
+
+[Define]
+Type=Personal Data Marketplace
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+DATARIGHTS=60
+TRUSTSYS=40
+[Domains]
+KeepMyData
+MySignal
+TermsOfMe
+ClaimKey
+GrantAccess
+AskForIt
+UseWithCare
+DataLease
+SelfCustody
+YourReceipt
+
+[Define]
+Type=Personal Longevity Service
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+AIMODELS=30
+LIFEMODEL=35
+REGENCARE=35
+[Domains]
+LongTomorrow
+Everwell
+LifeContinuum
+MoreYears
+AgeWell
+RenewLife
+VitalSpan
+SecondSpring
+LifeAhead
+Enduring
+
+[Define]
+Type=Planetary Management Network
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+AGENTORCH=30
+PLANFORE=35
+PLANCTRL=35
+[Domains]
+Earthkeeper
+WorldBalance
+BlueAccord
+TerraPulse
+PlanetWorks
+CommonEarth
+Skywater
+LivingPlanet
+GaiaGrid
+WholeEarth
+
+[Define]
+Type=Prediction Market
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=70
+Features=30
+[Tech]
+DATAAGGR=25
+EVENTMKTS=75
+[Domains]
+OddsOn
+CallIt
+YesNo
+Probable
+EventTrade
+Foretell
+OutcomeX
+Predictd
+FutureBid
+GuessRight
+
+[Define]
+Type=Real Estate Portal
+Revenue model=Advertising
+Userbase potential=70
+Average click-through rate=2%
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+DISCOVERY=45
+PROPLIST=55
+[Domains]
+Plotter
+KeyScout
+MoveIn
+Homehunch
+BrickMap
+Nestd
+DoorList
+PlotFind
+RoomRadar
+Househunt
+
+[Define]
+Type=Ride-Hailing
+Revenue model=Service Fees
+Userbase potential=70
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+MATCHENG=55
+ROUTEDISP=45
+[Domains]
+Hailr
+ZipHop
+StreetHop
+CurbCall
+GoCab
+RideRush
+RideAlong
+CurbRush
+RideSnap
+Hailbird
+
+[Define]
+Type=Search Engine
+Revenue model=Advertising
+Userbase potential=100
+Average click-through rate=2.2%
+[Overall Quality]
+Tech=80
+Features=20
+[Tech]
+DISCOVERY=25
+RANKING=35
+SEARCHIDX=40
+[Domains]
+Siftly
+Veyra
+Quorix
+Navilo
+Trovana
+Seekory
+Lumera
+Findora
+Indexa
+Orivio
+
+[Define]
+Type=Shared Mind Network
+Revenue model=Advertising
+Userbase potential=100
+Average click-through rate=5.5%
+[Overall Quality]
+Tech=60
+Content=40
+[Tech]
+NEURALNET=35
+COGSYNC=35
+EXPENCODE=30
+[Domains]
+ThoughtFusion
+SynapseUnion
+BrainBlend
+MergeState
+CoreMerge
+JoinedCurrent
+NetworkedSelf
+JointState
+SingleThread
+ThinkAsOne
+
+[Define]
+Type=Social Network
+Revenue model=Advertising
+Userbase potential=100
+Average click-through rate=1.6%
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+SOCGRAPH=40
+MESSAGENET=20
+FEEDRANK=40
+[Domains]
+Popin
+Outloud
+Daydrop
+Klique
+Overheard
+Pals
+Chatterday
+Linklet
+Folkfeed
+Palstack
+
+[Define]
+Type=Streaming Service
+Revenue model=Subscription
+Userbase potential=80
+[Overall Quality]
+Tech=40
+Content=60
+[Tech]
+CONTENTDLV=50
+MEDCAT=50
+[Domains]
+Cutscene
+OffAir
+Boxset
+NextEpisode
+Flickside
+CueUp
+Viewbit
+SceneShift
+Rewindr
+Longplay
+
+[Define]
+Type=Synthetic Person Market
+Revenue model=Service Fees
+Userbase potential=90
+[Overall Quality]
+Tech=70
+Features=30
+[Tech]
+MARKETENG=45
+DATARIGHTS=55
+[Domains]
+MadePeople
+LivingCode
+OwnName
+SignedSelf
+NewCitizen
+CitizenZero
+SomeoneNew
+HumanEnough
+MoreThanCode
+BornDigital
+
+[Define]
+Type=Travel Booking
+Revenue model=Service Fees
+Userbase potential=70
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+TRANSRAIL=35
+BOOKFLOW=65
+[Domains]
+Tripstack
+Offmap
+GoFar
+Staygo
+FlyStay
+EscapePlan
+GetGoing
+Wayout
+TripTix
+RoamReady
+
+[Define]
+Type=Video Platform
+Revenue model=Advertising
+Userbase potential=80
+Average click-through rate=1.2%
+[Overall Quality]
+Tech=60
+Features=40
+[Tech]
+CONTENTDLV=55
+RANKING=45
+[Domains]
+Clipza
+Loopary
+Castivo
+Vizora
+Watchra
+Frameza
+Vidello
+Showlio
+Clipora
+Reello
+
+[Define]
+Type=Virtual Civilization
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=50
+Content=50
+[Tech]
+PERSISTWLD=30
+VIRTUALGOV=40
+SIMECON=30
+[Domains]
+FirstCharter
+NewPolis
+The Assembly
+PublicPact
+FoundersDay
+NewBanner
+NationZero
+DawnState
+The Next Country
+EveryCitizen
+
+[Define]
+Type=Virtual World
+Revenue model=Subscription
+Userbase potential=100
+[Overall Quality]
+Tech=50
+Content=50
+[Tech]
+PERSISTWLD=30
+EXPENCODE=30
+AVATAR=40
+[Domains]
+EverywhereElse
+Wakeworld
+Farfields
+The Next Place
+FartherOut
+OpenDream
+SecondSky
+NoEdges
+NeverStill
+DreamTerrain

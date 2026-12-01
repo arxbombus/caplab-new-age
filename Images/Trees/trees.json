@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "trees": [
+    {"code": "TREE01", "file": "tree01.png", "maxHeight": 11.88, "widthFraction": 0.648, "depthFraction": 0.576, "heightScale": 1.15},
+    {"code": "TREE02", "file": "tree02.png", "maxHeight": 12.384, "widthFraction": 0.648, "depthFraction": 0.576, "heightScale": 1.15},
+    {"code": "TREE03", "file": "tree03.png", "maxHeight": 12.6, "widthFraction": 0.648, "depthFraction": 0.576, "heightScale": 1.15},
+    {"code": "TREE04", "file": "tree04.png", "maxHeight": 1.2, "widthFraction": 0.45, "depthFraction": 0.4},
+    {"code": "TREE05", "file": "tree05.png", "maxHeight": 1.0, "widthFraction": 0.45, "depthFraction": 0.4}
+  ]
+}
